@@ -1,0 +1,29 @@
+{
+  "start": "2022-01-01",
+  "requested_end_exclusive": "2026-12-01",
+  "end_exclusive": "2026-12-01",
+  "study_area": [
+    89.2,
+    24.75,
+    89.28,
+    24.83
+  ],
+  "grid": 4,
+  "scale_m": 60,
+  "crs": "EPSG:32645",
+  "minimum_valid_fraction": 0.5,
+  "minimum_crop_fraction": 0.3,
+  "validation_start": "2024-01-01",
+  "test_start": "2025-01-01",
+  "selected_method": "Random Forest",
+  "validation_mae": {
+    "Persistence": 0.1696460680131875,
+    "Linear Regression": 0.07344280009029232,
+    "Random Forest": 0.054160021876266076
+  },
+  "forecast_month": "2026-12-01",
+  "sources": [
+    "COPERNICUS/S2_SR_HARMONIZED",
+    "ESA/WorldCover/v200"
+  ]
+}

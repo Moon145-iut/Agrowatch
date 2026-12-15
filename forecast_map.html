@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_195f2ef75110809f9a55ce1205ef07bb {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_195f2ef75110809f9a55ce1205ef07bb" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_195f2ef75110809f9a55ce1205ef07bb = L.map(
+                "map_195f2ef75110809f9a55ce1205ef07bb",
+                {
+                    center: [24.79, 89.24000000000001],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 12,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+
+            
+
+        
+    
+            var tile_layer_07cdc5e07f08ad4c661ce42eb78d6efd = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_07cdc5e07f08ad4c661ce42eb78d6efd.addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+            var rectangle_36631cb292443b36229ecdbab67c40eb = L.rectangle(
+                [[24.75, 89.2], [24.77, 89.22]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_6fb283ac5505edaf7432f1a89315b306 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c97e861ae98f954911146b6bf3a0c5e3 = $(`<div id="html_c97e861ae98f954911146b6bf3a0c5e3" style="width: 100.0%; height: 100.0%;">Zone 1<br>Forecast NDVI: 0.332<br>No low-greenness flag</div>`)[0];
+                popup_6fb283ac5505edaf7432f1a89315b306.setContent(html_c97e861ae98f954911146b6bf3a0c5e3);
+            
+        
+
+        rectangle_36631cb292443b36229ecdbab67c40eb.bindPopup(popup_6fb283ac5505edaf7432f1a89315b306)
+        ;
+
+        
+    
+    
+            rectangle_36631cb292443b36229ecdbab67c40eb.bindTooltip(
+                `<div>
+                     Zone 1: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_55e40b5a5bc11720d5db0e298fad0e70 = L.rectangle(
+                [[24.75, 89.22], [24.77, 89.24000000000001]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_81afa08ceb60f80f77e137f8b463d0e8 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6c483ba7bfc27852540e2d634373326e = $(`<div id="html_6c483ba7bfc27852540e2d634373326e" style="width: 100.0%; height: 100.0%;">Zone 2<br>Forecast NDVI: 0.295<br>No low-greenness flag</div>`)[0];
+                popup_81afa08ceb60f80f77e137f8b463d0e8.setContent(html_6c483ba7bfc27852540e2d634373326e);
+            
+        
+
+        rectangle_55e40b5a5bc11720d5db0e298fad0e70.bindPopup(popup_81afa08ceb60f80f77e137f8b463d0e8)
+        ;
+
+        
+    
+    
+            rectangle_55e40b5a5bc11720d5db0e298fad0e70.bindTooltip(
+                `<div>
+                     Zone 2: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_14413c8328860a4fec26a432afe7719a = L.rectangle(
+                [[24.75, 89.24000000000001], [24.77, 89.26]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_a3d7c3a2a64c3ec36739e3eb1a862860 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f7caa2be8b283e5f4de2c9772c73db5b = $(`<div id="html_f7caa2be8b283e5f4de2c9772c73db5b" style="width: 100.0%; height: 100.0%;">Zone 3<br>Forecast NDVI: 0.311<br>No low-greenness flag</div>`)[0];
+                popup_a3d7c3a2a64c3ec36739e3eb1a862860.setContent(html_f7caa2be8b283e5f4de2c9772c73db5b);
+            
+        
+
+        rectangle_14413c8328860a4fec26a432afe7719a.bindPopup(popup_a3d7c3a2a64c3ec36739e3eb1a862860)
+        ;
+
+        
+    
+    
+            rectangle_14413c8328860a4fec26a432afe7719a.bindTooltip(
+                `<div>
+                     Zone 3: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_b55984bc349604d4419550f53b868886 = L.rectangle(
+                [[24.75, 89.26], [24.77, 89.28]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_3d86b173aa66297dec7385af98da208e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0a48d21d3494d12a60ed27c0219bd3c6 = $(`<div id="html_0a48d21d3494d12a60ed27c0219bd3c6" style="width: 100.0%; height: 100.0%;">Zone 4<br>Forecast NDVI: 0.303<br>No low-greenness flag</div>`)[0];
+                popup_3d86b173aa66297dec7385af98da208e.setContent(html_0a48d21d3494d12a60ed27c0219bd3c6);
+            
+        
+
+        rectangle_b55984bc349604d4419550f53b868886.bindPopup(popup_3d86b173aa66297dec7385af98da208e)
+        ;
+
+        
+    
+    
+            rectangle_b55984bc349604d4419550f53b868886.bindTooltip(
+                `<div>
+                     Zone 4: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_7913363698e691761caa9f1b986b64d4 = L.rectangle(
+                [[24.77, 89.2], [24.79, 89.22]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_9a8056785494ad5ac1c839b2b8d0d389 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6fc90ddb3514fd2f60ae07e01ed00df9 = $(`<div id="html_6fc90ddb3514fd2f60ae07e01ed00df9" style="width: 100.0%; height: 100.0%;">Zone 5<br>Forecast NDVI: 0.324<br>No low-greenness flag</div>`)[0];
+                popup_9a8056785494ad5ac1c839b2b8d0d389.setContent(html_6fc90ddb3514fd2f60ae07e01ed00df9);
+            
+        
+
+        rectangle_7913363698e691761caa9f1b986b64d4.bindPopup(popup_9a8056785494ad5ac1c839b2b8d0d389)
+        ;
+
+        
+    
+    
+            rectangle_7913363698e691761caa9f1b986b64d4.bindTooltip(
+                `<div>
+                     Zone 5: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_652b6ea02ec71a3eb660289f6022f527 = L.rectangle(
+                [[24.77, 89.22], [24.79, 89.24000000000001]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_6f0dd3e0fc732206f7fe7d914628f286 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9aaf95deaa0f6edccd71ac8bdde478f0 = $(`<div id="html_9aaf95deaa0f6edccd71ac8bdde478f0" style="width: 100.0%; height: 100.0%;">Zone 6<br>Forecast NDVI: 0.320<br>No low-greenness flag</div>`)[0];
+                popup_6f0dd3e0fc732206f7fe7d914628f286.setContent(html_9aaf95deaa0f6edccd71ac8bdde478f0);
+            
+        
+
+        rectangle_652b6ea02ec71a3eb660289f6022f527.bindPopup(popup_6f0dd3e0fc732206f7fe7d914628f286)
+        ;
+
+        
+    
+    
+            rectangle_652b6ea02ec71a3eb660289f6022f527.bindTooltip(
+                `<div>
+                     Zone 6: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_5ef952e6a0051acd8c5c4d54115ab66c = L.rectangle(
+                [[24.77, 89.24000000000001], [24.79, 89.26]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_178b664793bf4fccabb2dbcca2fde58c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cfda7a9e0a5595fd484ad5ca6341639d = $(`<div id="html_cfda7a9e0a5595fd484ad5ca6341639d" style="width: 100.0%; height: 100.0%;">Zone 7<br>Forecast NDVI: 0.285<br>No low-greenness flag</div>`)[0];
+                popup_178b664793bf4fccabb2dbcca2fde58c.setContent(html_cfda7a9e0a5595fd484ad5ca6341639d);
+            
+        
+
+        rectangle_5ef952e6a0051acd8c5c4d54115ab66c.bindPopup(popup_178b664793bf4fccabb2dbcca2fde58c)
+        ;
+
+        
+    
+    
+            rectangle_5ef952e6a0051acd8c5c4d54115ab66c.bindTooltip(
+                `<div>
+                     Zone 7: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_5183052ba73328ffcdb5abbf8c49e8b4 = L.rectangle(
+                [[24.77, 89.26], [24.79, 89.28]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_1a3aec0d9bf0792ca1f9d59c2f1ec0b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ba6a22e96d29b890f759690658f94d73 = $(`<div id="html_ba6a22e96d29b890f759690658f94d73" style="width: 100.0%; height: 100.0%;">Zone 8<br>Forecast NDVI: 0.283<br>No low-greenness flag</div>`)[0];
+                popup_1a3aec0d9bf0792ca1f9d59c2f1ec0b0.setContent(html_ba6a22e96d29b890f759690658f94d73);
+            
+        
+
+        rectangle_5183052ba73328ffcdb5abbf8c49e8b4.bindPopup(popup_1a3aec0d9bf0792ca1f9d59c2f1ec0b0)
+        ;
+
+        
+    
+    
+            rectangle_5183052ba73328ffcdb5abbf8c49e8b4.bindTooltip(
+                `<div>
+                     Zone 8: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_de9807e2b96f4b85fc6bb393ca0ceb9b = L.rectangle(
+                [[24.79, 89.2], [24.81, 89.22]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_777d0abaa2457108c9c12f93a149daef = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8d3890fb3cd28f061cc5092e61af567c = $(`<div id="html_8d3890fb3cd28f061cc5092e61af567c" style="width: 100.0%; height: 100.0%;">Zone 9<br>Forecast NDVI: 0.371<br>No low-greenness flag</div>`)[0];
+                popup_777d0abaa2457108c9c12f93a149daef.setContent(html_8d3890fb3cd28f061cc5092e61af567c);
+            
+        
+
+        rectangle_de9807e2b96f4b85fc6bb393ca0ceb9b.bindPopup(popup_777d0abaa2457108c9c12f93a149daef)
+        ;
+
+        
+    
+    
+            rectangle_de9807e2b96f4b85fc6bb393ca0ceb9b.bindTooltip(
+                `<div>
+                     Zone 9: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_9e91a0453224b5205f5ab18020bc4692 = L.rectangle(
+                [[24.79, 89.22], [24.81, 89.24000000000001]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_908ee82b8a46bb2d4411c8d65d2dd05b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_727440a19f261f0ba073ec657424544e = $(`<div id="html_727440a19f261f0ba073ec657424544e" style="width: 100.0%; height: 100.0%;">Zone 10<br>Forecast NDVI: 0.356<br>No low-greenness flag</div>`)[0];
+                popup_908ee82b8a46bb2d4411c8d65d2dd05b.setContent(html_727440a19f261f0ba073ec657424544e);
+            
+        
+
+        rectangle_9e91a0453224b5205f5ab18020bc4692.bindPopup(popup_908ee82b8a46bb2d4411c8d65d2dd05b)
+        ;
+
+        
+    
+    
+            rectangle_9e91a0453224b5205f5ab18020bc4692.bindTooltip(
+                `<div>
+                     Zone 10: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_e8bd6db9a6ca8937acb80b4125fb7090 = L.rectangle(
+                [[24.79, 89.24000000000001], [24.81, 89.26]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_27eae5c2edeb20f11fe625c62d3f4953 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8698e2434921b07b3c6ddb378140a79f = $(`<div id="html_8698e2434921b07b3c6ddb378140a79f" style="width: 100.0%; height: 100.0%;">Zone 11<br>Forecast NDVI: 0.304<br>No low-greenness flag</div>`)[0];
+                popup_27eae5c2edeb20f11fe625c62d3f4953.setContent(html_8698e2434921b07b3c6ddb378140a79f);
+            
+        
+
+        rectangle_e8bd6db9a6ca8937acb80b4125fb7090.bindPopup(popup_27eae5c2edeb20f11fe625c62d3f4953)
+        ;
+
+        
+    
+    
+            rectangle_e8bd6db9a6ca8937acb80b4125fb7090.bindTooltip(
+                `<div>
+                     Zone 11: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_6c65c3e9e9f6e88827de4df2048df76d = L.rectangle(
+                [[24.79, 89.26], [24.81, 89.28]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_a765fed2064cf95afdabf1ca25e51c2f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ad9b632fa9fc468a39588d7bed978472 = $(`<div id="html_ad9b632fa9fc468a39588d7bed978472" style="width: 100.0%; height: 100.0%;">Zone 12<br>Forecast NDVI: 0.366<br>No low-greenness flag</div>`)[0];
+                popup_a765fed2064cf95afdabf1ca25e51c2f.setContent(html_ad9b632fa9fc468a39588d7bed978472);
+            
+        
+
+        rectangle_6c65c3e9e9f6e88827de4df2048df76d.bindPopup(popup_a765fed2064cf95afdabf1ca25e51c2f)
+        ;
+
+        
+    
+    
+            rectangle_6c65c3e9e9f6e88827de4df2048df76d.bindTooltip(
+                `<div>
+                     Zone 12: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_f11e97c60e5ca180c1408bb0d05d2559 = L.rectangle(
+                [[24.81, 89.2], [24.83, 89.22]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_2d1b77c5e2cf17ba5f5d08f96bea9fb1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2db98ca49860999e5d1384c90b20c6c9 = $(`<div id="html_2db98ca49860999e5d1384c90b20c6c9" style="width: 100.0%; height: 100.0%;">Zone 13<br>Forecast NDVI: 0.350<br>No low-greenness flag</div>`)[0];
+                popup_2d1b77c5e2cf17ba5f5d08f96bea9fb1.setContent(html_2db98ca49860999e5d1384c90b20c6c9);
+            
+        
+
+        rectangle_f11e97c60e5ca180c1408bb0d05d2559.bindPopup(popup_2d1b77c5e2cf17ba5f5d08f96bea9fb1)
+        ;
+
+        
+    
+    
+            rectangle_f11e97c60e5ca180c1408bb0d05d2559.bindTooltip(
+                `<div>
+                     Zone 13: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_c00f2a11e9f5eacf77eea81f246a0ea7 = L.rectangle(
+                [[24.81, 89.22], [24.83, 89.24000000000001]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_2c38242d1e3b2f67273cbe829f7d2cc2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_af4fc7a058c55c06d0ff6e1a8b1c5a87 = $(`<div id="html_af4fc7a058c55c06d0ff6e1a8b1c5a87" style="width: 100.0%; height: 100.0%;">Zone 14<br>Forecast NDVI: 0.350<br>No low-greenness flag</div>`)[0];
+                popup_2c38242d1e3b2f67273cbe829f7d2cc2.setContent(html_af4fc7a058c55c06d0ff6e1a8b1c5a87);
+            
+        
+
+        rectangle_c00f2a11e9f5eacf77eea81f246a0ea7.bindPopup(popup_2c38242d1e3b2f67273cbe829f7d2cc2)
+        ;
+
+        
+    
+    
+            rectangle_c00f2a11e9f5eacf77eea81f246a0ea7.bindTooltip(
+                `<div>
+                     Zone 14: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4f4e3c3e250042a12f73579139fb7fe4 = L.rectangle(
+                [[24.81, 89.24000000000001], [24.83, 89.26]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_1bda73cf5749a4af41ea33f8bc186565 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_982050386e0bde45c4474983592973dc = $(`<div id="html_982050386e0bde45c4474983592973dc" style="width: 100.0%; height: 100.0%;">Zone 15<br>Forecast NDVI: 0.356<br>No low-greenness flag</div>`)[0];
+                popup_1bda73cf5749a4af41ea33f8bc186565.setContent(html_982050386e0bde45c4474983592973dc);
+            
+        
+
+        rectangle_4f4e3c3e250042a12f73579139fb7fe4.bindPopup(popup_1bda73cf5749a4af41ea33f8bc186565)
+        ;
+
+        
+    
+    
+            rectangle_4f4e3c3e250042a12f73579139fb7fe4.bindTooltip(
+                `<div>
+                     Zone 15: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            var rectangle_4d71e9f9dad2e4d283aae12c81620ac7 = L.rectangle(
+                [[24.81, 89.26], [24.83, 89.28]],
+                {"bubblingMouseEvents": true, "color": "#15803d", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "#15803d", "fillOpacity": 0.55, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "noClip": false, "opacity": 1.0, "smoothFactor": 1.0, "stroke": true, "weight": 2}
+            ).addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+    
+        var popup_c173d52d02462ce0ec23003c2e0a6dc1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c51568b9b2d2b516ce4a3131428b2999 = $(`<div id="html_c51568b9b2d2b516ce4a3131428b2999" style="width: 100.0%; height: 100.0%;">Zone 16<br>Forecast NDVI: 0.368<br>No low-greenness flag</div>`)[0];
+                popup_c173d52d02462ce0ec23003c2e0a6dc1.setContent(html_c51568b9b2d2b516ce4a3131428b2999);
+            
+        
+
+        rectangle_4d71e9f9dad2e4d283aae12c81620ac7.bindPopup(popup_c173d52d02462ce0ec23003c2e0a6dc1)
+        ;
+
+        
+    
+    
+            rectangle_4d71e9f9dad2e4d283aae12c81620ac7.bindTooltip(
+                `<div>
+                     Zone 16: No low-greenness flag
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+            tile_layer_07cdc5e07f08ad4c661ce42eb78d6efd.addTo(map_195f2ef75110809f9a55ce1205ef07bb);
+        
+</script>
+</html>
